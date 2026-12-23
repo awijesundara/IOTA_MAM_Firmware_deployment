@@ -18,7 +18,7 @@
     "express-ejs-layouts": "^2.5.1",
     "iota.lib.js": "^0.5.2",
     "kubo-rpc-client": "^4.1.1",
-    "morgan": "^1.10.0",
+    "morgan": "^1.12.1",
     "multer": "^1.4.5-lts.1",
     "passport": "^0.7.0",
     "passport-facebook": "^3.0.0",
