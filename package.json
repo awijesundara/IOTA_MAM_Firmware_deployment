@@ -26,6 +26,6 @@
     "sha256-file": "^1.0.0"
   },
   "devDependencies": {
-    "eslint": "^8.57.0"
+    "eslint": "^10.17.0"
   }
 }
